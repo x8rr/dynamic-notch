@@ -30,3 +30,7 @@ The notch lives in `src/App.tsx`. Its expanded size and corner radius are in the
 - Tailwind CSS v4
 - Motion
 - Oxlint
+
+## License
+
+MIT, see [LICENSE](LICENSE).
