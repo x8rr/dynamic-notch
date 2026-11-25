@@ -34,3 +34,7 @@ The notch lives in `src/App.tsx`. Its expanded size and corner radius are in the
 ## License
 
 MIT, see [LICENSE](LICENSE).
+
+
+## note from developer
+i wrote the code from scratch with no ai but claude created this repo don't attack me for "vibecoding"
