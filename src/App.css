@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+.notch::after {
+  content: "";
+  background: radial-gradient(circle at bottom left, transparent 1.35rem, black 1.35rem);
+  height: 1.35rem;
+  width: 1.35rem;
+  position: absolute;
+  left: -1.35rem;
+}
+.notch::before {
+  content: "";
+  background: radial-gradient(circle at bottom right, transparent 1.35rem, black 1.35rem);
+  height: 1.35rem;
+  width: 1.35rem;
+  position: absolute;
+  right: -1.35rem;
+}
+.notch {
+  border-bottom-right-radius: 16px;
+  border-bottom-left-radius: 16px;
+}
